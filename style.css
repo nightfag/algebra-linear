@@ -1,0 +1,29 @@
+body{
+    margin:0;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background:#0f1117;
+    color:#e4e6eb;
+}
+.container{
+    width:760px;
+    margin:auto;
+    margin-top:40px;
+    background:#161b22;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 25px rgba(0,0,0,0.6);
+}
+h1{text-align:center;font-weight:500;letter-spacing:1px;}
+.subtitle{text-align:center;color:#9da5b4;font-size:14px;margin-bottom:25px;}
+hr{border:none;border-top:1px solid #2a2f3a;margin:25px 0;}
+input{width:55px;padding:6px;margin:4px;background:#0f1117;border:1px solid #2c313c;color:white;border-radius:4px;}
+button{background:#1f6feb;border:none;color:white;padding:10px 14px;margin:6px;border-radius:6px;cursor:pointer;font-size:14px;transition:0.2s;}
+button:hover{background:#3b82f6;}
+#resultado{background:#0f1117;border:1px solid #2c313c;padding:15px;border-radius:6px;font-family: monospace;min-height:80px;overflow:auto;}
+#inputsA, #inputsB{margin-top:10px;}
+.section-title{font-weight:500;color:#c9d1d9;margin-top:20px;margin-bottom:5px;}
+.matrices{display:flex;gap:30px;}
+.matrix-container{flex:1;background:#1a1f29;padding:15px;border-radius:8px;}
+table{border-collapse:collapse;width:100%;}
+td{border:1px solid #2c313c;padding:5px 10px;text-align:center;}
+h3{margin-bottom:10px;color:#c9d1d9;}

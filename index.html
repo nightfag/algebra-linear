@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Plataforma de Álgebra Linear</title>
+<style>
+body{
+    margin:0;
+    font-family:"Segoe UI", Roboto, Arial, sans-serif;
+    background:#0f1117;
+    color:#e4e6eb;
+}
+.container{
+    width:780px;
+    margin:auto;
+    margin-top:30px;
+    background:#161b22;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 25px rgba(0,0,0,0.6);
+}
+h1{text-align:center;font-weight:500;letter-spacing:1px;}
+.subtitle{text-align:center;color:#9da5b4;font-size:14px;margin-bottom:25px;}
+hr{border:none;border-top:1px solid #2a2f3a;margin:25px 0;}
+input{width:55px;padding:6px;margin:4px;background:#0f1117;border:1px solid #2c313c;color:white;border-radius:4px;}
+button{background:#1f6feb;border:none;color:white;padding:10px 14px;margin:6px;border-radius:6px;cursor:pointer;font-size:14px;transition:0.2s;}
+button:hover{background:#3b82f6;}
+.result-box{background:#0f1117;border:1px solid #2c313c;padding:15px;border-radius:6px;font-family:monospace;min-height:80px;white-space:pre;}
+.matrix-section{margin-top:20px;}
+.matrix-title{font-weight:500;color:#c9d1d9;margin-bottom:8px;}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Plataforma de Álgebra Linear</h1>
+<p class="subtitle">Operações com Matrizes e Sistemas Lineares</p>
+<hr>
+
+<div class="matrix-section">
+<div class="matrix-title">Matriz A</div>
+Linhas <input type="number" id="rowsA" min="1">
+Colunas <input type="number" id="colsA" min="1">
+<button onclick="criarMatriz('A')">Criar Matriz A</button>
+<div id="inputsA"></div>
+</div>
+
+<div class="matrix-section">
+<div class="matrix-title">Matriz B</div>
+Linhas <input type="number" id="rowsB" min="1">
+Colunas <input type="number" id="colsB" min="1">
+<button onclick="criarMatriz('B')">Criar Matriz B</button>
+<div id="inputsB"></div>
+</div>
+
+<hr>
+<div class="matrix-section">
+<div class="matrix-title">Operações</div>
+<button onclick="transposta('A')">Transposta A</button>
+<button onclick="transposta('B')">Transposta B</button>
+<button onclick="soma()">Somar A + B</button>
+<button onclick="multiplicar()">Multiplicação Elemento</button>
+<button onclick="dot()">Multiplicação Matricial A x B</button>
+<button onclick="gauss('A')">Eliminação Gauss A</button>
+<button onclick="gauss('B')">Eliminação Gauss B</button>
+<button onclick="solve('A')">Resolver Sistema A</button>
+<button onclick="solve('B')">Resolver Sistema B</button>
+</div>
+
+<hr>
+<div class="matrix-section">
+<div class="matrix-title">Resultado</div>
+<div class="result-box" id="resultado"></div>
+</div>
+</div>
+
+<script src="matrix.js"></script>
+<script src="vector.js"></script>
+<script src="linearAlgebra.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
